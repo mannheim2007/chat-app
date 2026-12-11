@@ -1,4 +1,6 @@
-# Chat App – frontend
+# Chat App 
+
+#– frontend
 
 Egy Messenger-szerű chat oldal. Telefonon és gépen is megy.
 
